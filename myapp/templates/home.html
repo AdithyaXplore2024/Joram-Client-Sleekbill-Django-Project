@@ -1,0 +1,110 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+ {% include "base.html" %} <br><!-- main layout file Include reusable small snippets like navbar -->
+    <body class="homepg">
+        
+        <div class="firstdiv">
+            <img src="{% static 'jorampics/joram1.jpg' %}" style="width: 1262px;"/>
+        </div><br>
+        <div class="zerodiv" style="background-color: rgba(183, 183, 183, 0.493);padding-bottom: 5px;">
+            <h2 style="text-align: center;"> About Us</h2>
+            <h3 style="text-align: center;background-color: black;color: white;margin-left: 150px;margin-right: 150px;">JORAM AUTOMOTIVE</h3>
+            <p style="text-align: justify;padding-left: 150px;padding-right: 150px; font-size: 20px;">At Joram Automotive India Pvt Ltd, we specialize in manufacturing and assembling accessories, customizing, modifying, and servicing imported motorbikes and cars. With a decade of expertise, we are also the authorized South-Indian distributors of Amsoil synthetic automobile lubricants and Acerbis biking gears and accessories. Additionally, we excel in organizing, promoting, and branding motor sports events, including providing necessary training. Our passion for automotive excellence drives our commitment to quality and customer satisfaction.</p>
+        </div><br>
+        <div class="zerodiv1" style="background-color: rgba(183, 183, 183, 0.493);padding-bottom: 5px;">
+            <h2 style="text-align: center;"> Strategic Focus</h2>
+            <div class="sf1" style="display: flex;gap: 5px;">
+                <div class="vision">
+                    <h3 style="text-align: center;padding-left: 50px;">VISION</h3>
+                    <p style="text-align: center;padding-right: 50px;padding-left: 100px;">To be the leading provider of premium automotive customization, modification, and motor sports services in India, setting new standards for quality, innovation, and customer satisfaction.</p>
+                </div>
+                <div class="mission">
+                    <h3 style="text-align: center;padding-left: 100px;">MISSION</h3>
+                    <p style="text-align: center;padding-right: 100px;padding-left: 200px;">Our mission is to deliver exceptional automotive solutions and experiences through high-quality products, expert services, and a passion for motor sports, driving the growth and development of the automotive community in India.</p>
+                </div>
+            </div>
+        </div><br>
+        <div class="seconddiv">
+            <h2 style="text-align: center;">Shop by categories</h2>
+            <div class="seconddivimg" style="display: flex;gap: 10px;">
+                <img src="{% static 'jorampics/spc1.jpg' %}" style="width: 500px;border: 1px solid white;background-color: black;"/>
+                <img src="{% static 'jorampics/spc2.jpg' %}" style="width: 500px;border: 1px solid white;background-color: black;"/>
+                <img src="{% static 'jorampics/spc3.jpg' %}" style="width: 500px;border: 1px solid white;background-color: black;"/>
+                <img src="{% static 'jorampics/spc4.jpg' %}" style="width: 500px;border: 1px solid white;background-color: black;"/>
+                <img src="{% static 'jorampics/spc5.jpg' %}" style="width: 500px;border: 1px solid white;background-color: black;"/>
+            </div>
+            <div class="name1" style="display: flex;color: black;gap: 80px;">
+                <h4 style="padding-left: 50px;">Fuel Additives</h4>
+                <h4 style="padding-left: 120px;">Motor Oil</h4>
+                <h4 style="padding-left: 70px;">Transmission Fluid</h4>
+                <h4 style="padding-left: 30px;">Cleaners & Protectants</h4>
+                <h4 style="padding-left: 20px;">Anti-freeze & Coolant</h4>
+            </div>
+            <p style="color: rgba(0, 0, 0, 0.205);">_________________________________________________________________________________________</p>
+        </div><br>
+        <div class="thirddiv">
+            <h2 style="text-align: center;">New Arrivals</h2>
+            <div class="seconddivimg" style="display: flex;gap: 10px;">
+                <img src="{% static 'jorampics/na1.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/na2.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/na3.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/na4.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/na5.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+            </div>
+            <div class="name1" style="display: flex;color: black;gap: 80px;">
+                <h4 style="padding-left: 50px;">European Motor Oil</h4>
+                <h4 style="padding-left: 70px;">Interceptor</h4>
+                <h4 style="padding-left: 110px;">Saber</h4>
+                <h4 style="padding-left: 55px;">Metric Motor Oil SAE15W-50</h4>
+                <h4 style="padding-left: 30px;">Diesel Oil</h4>
+            </div>
+            <p style="color: rgba(0, 0, 0, 0.205);">_________________________________________________________________________________________</p>
+        </div><br>
+        <div class="fourthdiv">
+            <h2 style="text-align: center;">Featured Products</h2>
+            <div class="seconddivimg" style="display: flex;gap: 10px;">
+                <img src="{% static 'jorampics/fp1.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/fp2.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/fp3.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/fp4.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+                <img src="{% static 'jorampics/fp5.jpg' %}" style="width: 243px;border: 1px solid black;background-color: white;"/>
+            </div>
+            <div class="name1" style="display: flex;color: black;gap: 80px;">
+                <h4 style="padding-left: 80px;">Motor Oil</h4>
+                <h4 style="padding-left: 100px;">Dominator</h4>
+                <h4 style="padding-left: 80px;">Transmission Fluid</h4>
+                <h4 style="padding-left: 40px;">Anti-freeze & Coolant</h4>
+                <h4 style="padding-left: 30px;">European Motor Oil</h4>
+            </div>
+            <p style="color: rgba(0, 0, 0, 0.205);">_________________________________________________________________________________________</p>
+        </div><br>
+    </body>
+    <footer class="footermain" style="padding: 20px;gap: 100px;display: flex; background-color: black; color: white; font-family: 'Times New Roman', Times, serif;">
+        <div class="footer1" style="font-family: 'Times New Roman', Times, serif;padding-left: 30px;">
+            <h1 class="heads1" style="font-size: 50px;text-align: left;color: greenyellow;">JORAM</h1>
+            <h6 style="font-size: 15px;">🗺️ 32, Siddhapudur Road,<br>Avarampalayam Road, Coimbatore,<br>Tamilnadu, India 641044.</h6> 
+            <h6 style="font-size: 15px;">📞 +91-8110030001</h6>
+            <h6 style="font-size: 15px;">✉️ support@joramautomotive.com</h6>      
+        </div>
+        <div class="footer2">
+            <h2 style="text-align: left;color: greenyellow;line-height: 0.5;padding-top: 30px">Company</h2>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">About Us</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Gallery</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Event</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Contact Us</h6>
+        </div>
+        <div class="footer3">
+            <h2 style="text-align: left;color: greenyellow;line-height: 0.5;padding-top: 30px">Terms and Policies</h2>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Privacy Policy</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Shipping Policy</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Terms of Cancellation</h6>
+            <h6 class="aboutus" style="font-size: 15px;line-height: 0.5">Terms of Conditions</h6>
+        </div>
+        <div class="footer4">
+            <h2 style="text-align: left;color: greenyellow;line-height: 0.5;padding-top: 30px">Secured Payment Gateways</h2><br>
+            <img src="{% static 'jorampics/payment-method.jpg' %}" style="width: 300px;"/>
+        </div>
+    </footer>
+    <p><b><span style="background-color: black;color: greenyellow;padding: 2px;">© 2025 | Joram Automotive India Pvt Ltd - All rights reserved</span></b></p>
+</html>

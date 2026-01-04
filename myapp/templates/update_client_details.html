@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  {% include "base.html" %}
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+    <body class=updateclientpg style="background-color: #ffffff;
+    opacity: 1;
+    background-image: radial-gradient(circle at center center, greenyellow, rgba(0, 0, 0, 0.374)), repeating-radial-gradient(circle at center center, greenyellow, greenyellow, 10px, transparent 20px, transparent 10px);
+    background-blend-mode: multiply;">
+      
+      {% if messages %}
+      {% for message in messages %}
+       {% if message.tags == 'error' %}
+       <div style="color: red;background-color: white;padding-bottom: 5px;padding-left: 5px;">
+    {{message}}
+   
+        </div>
+     {% endif %}
+      {% endfor %}
+     {% endif %}
+         {% if messages %}
+      {% for message in messages %}
+       {% if message.tags == 'success' %}
+       <div style="color: rgb(41, 208, 41);background-color: white;padding-bottom: 5px;padding-left: 5px;">
+    {{message}}
+   
+        </div>
+     {% endif %}
+      {% endfor %}
+     {% endif %}
+        
+<form method="POST" style="padding-left: 30px;padding-top: 30px" action="{% url 'client_update' %}">
+  {% csrf_token %}  
+  <div class="container"style="background-image: radial-gradient(white,greenyellow);border-radius: 20px;margin-bottom: 30px; margin-left: 300px;padding-left: 100px;padding-right: 200px;">
+      <h1 style="font-size: 50px;background-color: black;color: greenyellow;border: 2px Solid greenyellow;border-radius: 10px;padding-bottom: 2px;margin-right: -70px;margin-left:50px ;">Updation <i class="fas fa-sync"></i></h1>
+      <div class="fill" style="background-color: rgba(0, 0, 0, 0.4);margin-right: -190px;margin-left: -90px;border-radius: 20px; margin-bottom: 10px;">
+      <p>Update the Client details.</p>
+      <br>
+
+      <div class="mainfield" style="display: flex; gap:50px;background-color: rgba(255, 255, 255, 0.438);border-radius: 20px;margin-right: 10px;margin-left: 10px;"> 
+        <div class="firstsixfield" style="margin-left: 50px;margin-bottom: 20px;">
+        <label style="line-height: 2.5;"><b>Name of Client</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.client_name}}" name="client_name" id="client_name" >
+        <!--{{ student.s_name }} retrieves the s_name attribute from the student object from views.py in update_student function context-->
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="hidden" value="{{client1.id}}" name="client_id" id="client_id" >
+        <br>
+<br>
+        <label style="line-height: 2.5;"><b>Product Name</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.product_name}}" name="product_name" id="product_name" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Product Code</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.product_code}}" name="product_code" id="product_code" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Billing Address</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.billing_address}}" name="billing_address" id="billing_address" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Client Phone Number</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="tel" value="{{client1.client_phone}}" name="client_phone" id="client_phone"><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Payment Mode</b></label><br>
+        <select style="border: 1px solid black;padding: 10px;border-radius: 10px;" name="payment_mode" id="payment_mode">
+          <option value="{{client1.payment_mode}}">{{client1.payment_mode}}</option>
+          <option value="online_payment">Online Payment</option>
+          <option value="cash_payment">Cash Payment</option>
+        </select>
+        <br>
+      </div>
+      <div class="secondsixfield">
+        <label style="line-height: 2.5;"><b>GSTN ID</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.GSTN_id}}" name="GSTN_id" id="GSTN_id" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Product ID</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.product_id}}" name="product_id" id="product_id" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Quantity</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="number" value="{{client1.quantity}}" name="quantity" id="quantity" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Shipping Address</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.shipping_address}}" name="shipping_address" id="shipping_address" ><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Client Email ID</b></label>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="email" value="{{client1.client_email}}" name="client_email" id="client_email"><br>
+        <br>
+
+        <label style="line-height: 2.5;"><b>Price</b></label><br>
+        <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" value="{{client1.price}}" name="price" id="price"><br><br><br>
+      </div>
+    
+      </div><br><br>
+        <button class="submitbtn" type="submit" style="margin-left: 230px;"><b>Submit Here</b></button>
+      </div>
+    </div>
+
+  </form>
+    </body>
+	
+  </body>
+</html>
+

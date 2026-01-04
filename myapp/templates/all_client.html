@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  {% include "base.html" %}
+    <body class="allclientpg">
+  
+        <h1 style="padding-top: 20px;padding-left: 20px;">Registered Client Details</h1>  
+        <br>
+        <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Client Name</th>
+                <th>GSTN ID</th>
+                <th>Product Name</th>
+                <th>Product ID</th>
+                <th>Product Code</th>
+                <th>Quantity</th>
+                <th>Billing Address</th>
+                <th>Shipping Address</th>
+                <th>Client Email ID</th>
+                <th>Client Phone Number</th>
+                <th>Payment Mode</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+    
+            {% for client in clients %} <!--a loop that iterates over a collection of objects (studs) context in search_stu function in views.py-->
+            <tbody>
+              <tr>
+                <th>{{client.id}}</th>
+                <td>{{client.client_name}}</td>
+                <td>{{client.GSTN_id}}</td>
+                <td>{{client.product_name}}</td>
+                <td>{{client.product_id}}</td>
+                <td>{{client.product_code}}</td>
+                <td>{{client.quantity}}</td>
+                <td>{{client.billing_address}}</td>
+                <td>{{client.shipping_address}}</td>
+                <td>{{client.client_phone}}</td>
+                <td>{{client.client_email}}</td>
+                <td>{{client.payment_mode}}</td>
+                <td>{{client.price}}</td>
+
+              </tr>
+             
+            </tbody>{% endfor %}
+          </table>
+    </body>
+	
+  </body>
+</html>

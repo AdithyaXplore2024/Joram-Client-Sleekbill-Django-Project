@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  {% include "base.html" %}
+  <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+    <body class="searchclientpg" style="background-color: #ffffff;
+    opacity: 1;background-image: radial-gradient(circle at center center, greenyellow, rgba(0, 0, 0, 0.374)), repeating-radial-gradient(circle at center center, greenyellow, greenyellow, 10px, transparent 20px, transparent 10px);
+    background-blend-mode: multiply;">
+    
+<form method="POST" style="padding-left: 30px;padding-top: 30px">
+{% csrf_token %}  
+
+<div class="container" style="background-image: radial-gradient(white,greenyellow);border-radius: 20px;margin-bottom: 30px; margin-left: 300px;padding-left: 100px;padding-right: 200px;">
+    <h1 style="font-size: 50px;background-color: black;color: greenyellow;border: 2px Solid greenyellow;border-radius: 10px;padding-bottom: 2px;margin-right: -70px;margin-left:30px ;">Search Client <i class="fa fa-search"></i></h1>
+    <div class="fill" style="background-color: rgba(0, 0, 0, 0.4);margin-right: -190px;margin-left: -90px;border-radius: 20px; margin-bottom: 10px;">
+    <p>Kindly fill below information.</p><br>
+    <div class="mainfield" style="gap:50px;background-color: rgba(255, 255, 255, 0.438);border-radius: 20px;margin-right: 10px;margin-left: 10px;"> 
+    <div class="firstsixfield" style="margin-left: 50px;margin-bottom: 20px;padding-top:30px ;padding-left: 100px;">
+    <label style="line-height: 2.5;"><b>Name of Client</b></label><br>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;padding-right: 100px;" type="text" placeholder="Enter Client Name" name="client_name" id="client_name" required value="{{client_name}}"><br>
+    <br>
+    <label style="line-height: 2.5;"><b>GSTN ID</b></label><br>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;padding-right: 100px;"" type="text" placeholder="Enter GSTN ID" name="GSTN_id" id="GSTN_id" required value="{{GSTN_id}}"><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Client Email ID</b></label><br>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;padding-right: 100px;"" type="text" placeholder="Enter Email ID" name="client_email" id="client_email" required value="{{client_email}}"><br><br><br>
+    <br>
+    <button class="submitbtn" type="submit" style="margin-left: 70px;"><b>Search Here</b></button>
+    </div>
+    </div>
+  </div>
+</div>
+</form>
+    </body>
+	
+  </body>
+</html>
+

@@ -1,0 +1,98 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <!-- main layout file Include reusable small snippets like navbar -->
+    {% include "base.html" %}
+  <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+    <body class="regi" style="background-color: #ffffff;
+    opacity: 1;
+    background-image: radial-gradient(circle at center center, greenyellow, rgba(0, 0, 0, 0.374)), repeating-radial-gradient(circle at center center, greenyellow, greenyellow, 10px, transparent 20px, transparent 10px);
+    background-blend-mode: multiply;">
+      <!--messages are typically used for notifications, success messages, errors, or warnings after form submissions or user actions.-->
+      {% if messages %} <!-- Checks if there are any flash messages to display.-->
+      {% for message in messages %}  <!--Iterates over all messages.-->
+       {% if message.tags == 'error' %} <!--An error occurred-->
+     <div style="color:black ;background-color: red;padding-bottom: 5px;padding-left: 5px;">
+    {{message}} <!--Displays the message text.-->
+   
+        </div>
+     {% endif %}
+      {% endfor %}
+     {% endif %}
+         {% if messages %}
+      {% for message in messages %}
+       {% if message.tags == 'success' %} <!--Your operation was successful!-->
+     <div style="color: black;background-color:rgb(41, 208, 41);padding-bottom: 5px;padding-left: 5px;">
+    {{message}}
+   
+        </div>
+     {% endif %}
+      {% endfor %}
+     {% endif %}
+        
+        <form method="POST" style="padding-left: 30px;padding-top: 30px">
+            {% csrf_token %}  
+            <!-- CSRF (Cross-Site Request Forgery) token is a crucial security mechanism that prevents malicious websites from forcing authenticated users to perform actions they didn't intend. -->
+                  
+<div class="container" style="background-image: radial-gradient(white,greenyellow);border-radius: 20px;margin-bottom: 30px; margin-left: 300px;padding-left: 100px;padding-right: 200px;">
+    <h1 style="font-size: 50px;background-color: black;color: greenyellow;border: 2px Solid greenyellow;border-radius: 10px;padding-bottom: 2px;margin-right: -70px;margin-left:50px ;">Registration <i class="fa fa-user-circle-o"></i></h1>
+    <div class="fill" style="background-color: rgba(0, 0, 0, 0.4);margin-right: -190px;margin-left: -90px;border-radius: 20px; margin-bottom: 10px;">
+    <p style="margin-left: 40px;">Kindly fill in this form to register.</p><br>
+
+    <div class="mainfield" style="display: flex; gap:50px;background-color: rgba(255, 255, 255, 0.438);border-radius: 20px;margin-right: 10px;margin-left: 10px;"> 
+    <div class="firstsixfield" style="margin-left: 50px;margin-bottom: 20px;">
+    <label style="line-height: 2.5;"><b>Name of Client</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter Client Name" name="client_name" id="client_name" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Product Name</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter Product Name" name="product_name" id="product_name" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Product Code</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter Product Code" name="product_code" id="product_code" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Billing Address</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter Billing Address" name="billing_address" id="billing_address" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Client Phone Number</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="tel" placeholder="Enter Phone Number" name="client_phone" id="client_phone" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Payment Mode</b></label>
+    <select style="border: 1px solid black;padding: 10px;border-radius: 10px;padding-right: 55px;" name="payment_mode" id="payment_mode">
+        <option value="">Choose option</option>
+        <option value="online_payment">Online Payment</option>
+        <option value="cash_payment">Cash Payment</option>
+      </select><br>
+  </div>
+  <div class="secondsixfield">
+    <label style="line-height: 2.5;"><b>GSTN ID</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter GSTN ID" name="GSTN_id" id="GSTN_id" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Product ID</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="number" placeholder="Enter Product Id" name="product_id" id="product_id" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Quantity</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="number" placeholder="Enter Quantity" name="quantity" id="quantity" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Shipping Address</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="Enter Shipping Address" name="shipping_address" id="shipping_address" required><br>
+    <br>
+    <label style="line-height: 2.5;"><b>Client Email ID</b></label>
+    <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="email" placeholder="Enter Email ID" name="client_email" id="client_email" required><br>
+    <br>
+      <label style="line-height: 2.5;"><b>Price</b></label><br>
+      <input style="border: 1px solid black;padding: 10px;border-radius: 10px;" type="text" placeholder="00.00" name="price" id="price" required><br>  
+    </div>
+
+  </div><br><br>
+    <button class="submitbtn" type="submit" style="margin-left: 180px;"><b>Click here to Register</b></button>
+  </div>
+</div>
+
+</form>
+    </body>
+	
+  </body>
+</html>
+

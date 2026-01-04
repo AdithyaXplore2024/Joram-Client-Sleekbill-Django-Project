@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JORAM Client Billing System</title>
+    <link rel="shortcut icon" type="image/x-icon" href="{% static 'jorampics/joram_logo.jpg' %}">
+    <link rel="stylesheet" href="{% static 'css/joramstyle.css' %}">
+    <!--press ctrl + shift + r to refresh web page after modifying css-->
+</head>
+<body class="basepg">
+    <nav class=basenavs>
+        <div class="heading">
+            <h4 class="head4"style="font-family: 'Times New Roman', Times, serif; ">JORAM</h4>
+        </div>
+        <ul class="nav-links" style="font-family: 'Times New Roman', Times, serif;">
+            <li><a href="/">Home</a></li>
+            <li><a class="regactive" href="/reg">Registration</a></li>
+            <li><a href="/all_client">Our Clients</a></li>
+            <li><a href="/search_client">Search</a></li>
+            <li><a href="/delete_client">Update/Delete</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

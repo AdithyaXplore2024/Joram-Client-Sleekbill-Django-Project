@@ -1,0 +1,222 @@
+.basepg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    opacity: 1;
+    background-image: radial-gradient(circle at center center, greenyellow, #ffffff), repeating-radial-gradient(circle at center center, greenyellow, greenyellow, 10px, transparent 20px, transparent 10px);
+    background-blend-mode: multiply;
+}
+.deleteclientpg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    }
+.allclientpg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    } 
+.regpg{
+    background-color: white;
+}
+.head6{
+    color: white;
+}
+.head6:hover{
+    cursor: pointer;
+    color: greenyellow;
+}
+.homepg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    }
+.searchclientpg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    }
+.updateclientpg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    }
+.viewclientpg{
+    margin: 1px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color:greenyellow;
+    }
+.head4{
+    font-size: 30px;
+}
+.head4:hover{
+    color: greenyellow;
+    font-size: 45px;
+    transition: 1s;
+}
+.registerationclass:hover{
+    color: black;
+}
+   .body-text {
+    display: flex;
+    font-family: "Montserrat", sans-serif;
+    align-items: center;
+    justify-content: center;
+    margin-top: 250px;
+    }
+
+    nav {
+    display: block;
+    justify-content: space-around;
+    align-items:center;
+    min-height: 8vh;
+    background-color:black;
+    font-family: "Montserrat", sans-serif;
+    position: sticky;
+    top:0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    }
+    h4{
+        padding-left: 15px;
+        padding-bottom: 0px;
+        padding-top: 0px;
+    }
+
+    .heading {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 20px;
+    }
+    
+    .nav-links {
+    display: flex;
+    width: 50%;
+    padding-left: 0px;
+    }
+    
+    .nav-links li {
+    list-style: none;
+    }
+    
+    .nav-links a {
+    color: white;
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 14px 16px;
+    }
+    
+    
+    .submitbtn{
+        background-color: greenyellow;
+        color:black;
+        border-radius: 30px;
+        margin-bottom: 100px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-size: 20px;
+        border: 1px Solid white;
+        font-family: 'Times New Roman', Times, serif;
+        animation: blink 1.5s linear infinite;
+    }
+    .submitbtn:hover{
+        color:white;
+        background-color: black;
+        border: 1px Solid greenyellow;
+    }
+    
+    @keyframes blink {
+      0%, 100% {background-color:rgba(0, 0, 0, 0.105);}
+      50% {background-color: greenyellow;}
+    }
+    
+    .updatebtn{
+        background-color: blue;
+        color: white;
+        border: 1px solid black;
+        border-radius: 15px;
+        padding: 5px 10px;
+        cursor: pointer;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+    }
+    .updatebtn:hover{
+        color:blue;
+        background-color: white;
+    }
+    
+    .deletebtn{
+        background-color: red;
+        color: white;
+        border: 1px solid black;
+        border-radius: 15px;
+        padding: 5px 10px;
+        cursor: pointer;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        
+    }
+    .deletebtn:hover{
+        color:red;
+        background-color: white;
+    }
+    .nav-links a:hover:not(.active) {
+    background-color:white;
+    color: black;
+    }
+    .nav-links li a.regactive {
+    background-color:greenyellow;
+    color: black;
+    animation-name: example;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    } 
+    @keyframes example {
+        0%,100%   {background-color:greenyellow; left:0px; top:0px;}
+        50%  {background-color:rgb(255, 255, 255); left:200px; top:200px;
+        color: black;}
+      }
+    .nav-links li a.regactive:hover {
+        background-color:greenyellow;
+        color: white;
+        } 
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 25vw;
+        
+    }
+   
+    h1, p{
+        text-align: center;
+    }
+    
+    table{  
+            border-collapse: collapse;  
+            width: 100%;   
+        }  
+    th,td{  
+        border: 1px solid black;   
+        padding: 10px;  
+    } 
+    .aboutus{
+        color:white;
+        transition: transform .3s;
+    }
+    .aboutus:hover{
+        color: greenyellow;
+        transform: scale(1.3);
+    }
